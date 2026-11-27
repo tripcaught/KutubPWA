@@ -1,0 +1,1 @@
+import{B as y,y as o,z as v,Y as f,Z as l,F as m,E as p,G as i,_ as T,$ as A}from"./BRd0K8Vc.js";import{B as E}from"./HM_cUy11.js";function B(_,d,e){var s;o&&(s=A,v());var r=new E(_);y(()=>{var a=d()??null;if(o){var h=l(s),c=h===T,u=a!==null;if(c!==u){var t=m();p(t),r.anchor=t,i(!1),r.ensure(a,a&&(n=>e(n,a))),i(!0);return}}r.ensure(a,a&&(n=>e(n,a)))},f)}export{B as c};

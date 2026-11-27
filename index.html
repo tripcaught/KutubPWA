@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <link rel="stylesheet" type="text/css" href="/KutubPWA/spinner.css" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <script>
+            // Capture the install prompt early; it can fire before the /install route mounts
+            window.addEventListener('beforeinstallprompt', function (e) {
+                // Only take over the browser's install UI on the install page (hash routing)
+                if (/^#\/install(?:[/?]|$)/.test(window.location.hash)) {
+                    e.preventDefault();
+                    window.deferredInstallPrompt = e;
+                }
+            });
+        </script>
+        <link href="/KutubPWA/_app/immutable/entry/start.CNvFvF56.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/BSF_krXG.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/Dzs_xgUf.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/BRd0K8Vc.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/entry/app.CsUfhnbs.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/PPVm8Dsz.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DsnmJJEf.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/HM_cUy11.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DhdAqpcd.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/GlETIb3f.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DQToZgpp.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/nodes/0.BuCdDxDV.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/CgsIowsN.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/CmKuntbe.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/Cf_cVEdw.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/8TvMj5nA.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/CO7gmz5U.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/Ciz5HRfI.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/-_N1cNWm.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/B6uWTv28.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DRl4roo3.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DHMFthWj.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/CKJ9HZkj.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/CI-0ervn.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DBcZ93AO.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/MZoLscMd.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/CMPEB7wU.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/C8ZTy1Dx.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/CjM_OGxk.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/cr8zoUYl.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DeqUbV-u.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/BMwHntSs.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/nfh6oVX_.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/vYpFcfYe.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/hTgQ6rJX.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/BGyN9yYc.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/OzRTmeIe.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/B8Pp4qB7.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DowVS1-Z.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/D_DVV6WH.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/C6GRq6fr.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/JDP7Xmu9.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/CTTBYCkg.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DXnEbOXz.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/Dx6yiTU4.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DB0UB8pK.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/DNf2QHVn.js" rel="modulepreload">
+		<link href="/KutubPWA/_app/immutable/chunks/Bs5zlqzJ.js" rel="modulepreload">
+		
+		<link href="/KutubPWA/_app/immutable/assets/Slider.Gwf-r8Er.css" rel="stylesheet">
+		<link href="/KutubPWA/_app/immutable/assets/TextAppearanceSelector.C8MoyrvZ.css" rel="stylesheet">
+		<link href="/KutubPWA/_app/immutable/assets/0.B03zzquU.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <span class="spin" id="loading-spinner"></span>
+        <div>
+			<script>
+				{
+					__sveltekit_vqyjk6 = {
+						base: new URL('.', location).pathname.slice(0, -1),
+						assets: "/KutubPWA"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("/KutubPWA/_app/immutable/entry/start.CNvFvF56.js"),
+						import("/KutubPWA/_app/immutable/entry/app.CsUfhnbs.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element);
+					});
+
+					if ('serviceWorker' in navigator) {
+						const script_url = '/KutubPWA/service-worker.js';
+						const policy = globalThis?.window?.trustedTypes?.createPolicy(
+							'sveltekit-trusted-url',
+							{ createScriptURL(url) { return url; } }
+						);
+						const sanitised = policy?.createScriptURL(script_url) ?? script_url;
+						addEventListener('load', function () {
+							navigator.serviceWorker.register(sanitised, {"scope":"/KutubPWA/"});
+						});
+					}
+				}
+			</script>
+		</div>
+    </body>
+</html>
