@@ -1,0 +1,59 @@
+{
+  "name": "Kutub ReplaceNT",
+  "short_name": "KutubHassaniya",
+  "start_url" : "/KutubPWA/",
+  "scope" : "/KutubPWA/",
+  "display": "standalone",
+  "description": "This app makes all the resources from kutubhassaniya.org easily available on your phone.\nIt includes in the Hassaniya dialect:\n-The audio of the Gospels and writings of the disciples\n-The Way of Righteousness radio program audio and text\n-The Film of the Life of Jesus from the book of Mark\n-The texts from the Torah\nYou can choose to stream the files from the internet or download them to your phone.",
+  "dir": "rtl",
+  "lang": "mey",
+  "background_color": "#000B63",
+  "theme_color":"#000B63",
+  "icons": [
+    {
+      "src": "icons/icon-48.5iOSWA601QUxoGJHUHYC7A.png",
+      "sizes": "48x48",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-72.ek0JXAai5WtcYTWkj6xQhQ.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-96.ZAAwu9_qE9S-2pINbyCJiA.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-144.6DgYYdfYqUuMiUVXTJwc2A.png",
+      "sizes": "144x144",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.u-RDW53QXo0q9B0lIe2cdQ.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.x3fD8rDy6bBdzV-RcgbNGg.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-adaptive.EOHYBJYA7ud2CECOSATEGg.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "related_applications": [
+{ "platform" : "play", "url": "https://play.google.com/store/apps/details?id=org.kalaam.mauritania.hassaniya.mey" }
+  ]
+}
